@@ -1,0 +1,27 @@
+[package]
+name = "counter"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "sofleLabCounter"
+path = "src/main.rs"
+
+[lib]
+name = "counter"
+path = "src/store.rs"
+
+[dependencies]
+rusqlite = { version = "0.32", features = ["bundled"] }
+thiserror = { workspace = true }
+ctrlc = { version = "3", features = ["termination"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+io-kit-sys = "0.4"
+core-foundation = "0.10"
+objc2 = "0.5"
+objc2-app-kit = { version = "0.2", features = ["NSWorkspace", "NSRunningApplication"] }
+objc2-foundation = { version = "0.2", features = ["NSString"] }
+
+[dev-dependencies]
+tempfile = "3"

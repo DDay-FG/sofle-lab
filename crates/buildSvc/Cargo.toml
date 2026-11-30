@@ -1,0 +1,13 @@
+[package]
+name = "buildSvc"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "build_svc"
+path = "src/lib.rs"
+
+[dependencies]
+serde = { workspace = true }
+serde_yaml = "0.9"
+thiserror = { workspace = true }

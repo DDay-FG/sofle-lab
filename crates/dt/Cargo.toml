@@ -1,0 +1,10 @@
+[package]
+name = "dt"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+thiserror = { workspace = true }
+tree-sitter = "0.25"
+tree-sitter-devicetree = "0.15"
+sha2 = "0.10"

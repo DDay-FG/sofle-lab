@@ -1,0 +1,16 @@
+[package]
+name = "gitSvc"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "git_svc"
+path = "src/lib.rs"
+
+[dependencies]
+git2 = "0.20"
+thiserror = { workspace = true }
+serde = { workspace = true }
+
+[dev-dependencies]
+tempfile = "3"

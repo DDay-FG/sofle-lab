@@ -1,0 +1,20 @@
+# Build and dependency artifacts
+target/
+node_modules/
+dist/
+src-tauri/gen/
+
+# Environment and local overrides
+.env
+.env.*
+*.local
+fixturesLocal/
+
+# Local databases and firmware outputs
+*.db
+*.sqlite
+*.uf2
+
+# OS metadata
+.DS_Store
+Thumbs.db

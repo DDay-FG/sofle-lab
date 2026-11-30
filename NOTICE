@@ -1,0 +1,18 @@
+Third-Party Notices and Attribution
+
+sofle-lab includes test fixtures, a bundled sample keymap, and build manifest
+examples derived from open-source ZMK firmware configurations:
+
+1. ZMK Firmware (The ZMK Contributors)
+   - License: MIT
+   - Scope: Devicetree keymap syntax, standard ZMK behaviors, and base Sofle
+     keymap headers in `fixtures/sofle.keymap` and `examples/sample-sofle.keymap`.
+
+2. CODEKEEB Sofle Choc RGB ZMK Extensions
+   - Scope: Reference hardware overlays (`fixtures/sofle_left.overlay`,
+     `fixtures/sofle_right.overlay`), dynamic encoder rotation behavior
+     conventions, and `fixtures/west.yml` module references.
+
+3. Tree-sitter and tree-sitter-devicetree
+   - License: MIT
+   - Scope: Lossless concrete syntax tree parsing in `crates/dt`.

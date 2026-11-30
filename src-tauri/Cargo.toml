@@ -1,0 +1,25 @@
+[package]
+name = "soflelab-app"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "soflelab_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { workspace = true }
+serde_json = { workspace = true }
+dt = { path = "../crates/dt" }
+model = { path = "../crates/model" }
+gitSvc = { path = "../crates/gitSvc" }
+buildSvc = { path = "../crates/buildSvc" }
+counter = { path = "../crates/counter" }
+dirs = "6"
+
+[dev-dependencies]
+tempfile = "3"
